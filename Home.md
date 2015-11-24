@@ -22,9 +22,7 @@ To run a task, enter `gulp <task_name>` in the console.
 | `minify:css`          | Minify `bundle.css`. If it doesn't exist then run `concat:css` first. |
 
 ### TODO
-* remove extraneous jquery js files if any
-* move relevant jquery-ui files into proper directories instead of root directory (its current place)
-* make sure `concat:js` includes the above mentioned changes
 * add concat:html and minify:html tasks
 * add a task for image spriting (see [gulp.spritesmith](https://www.npmjs.com/package/gulp.spritesmith))
   * resize all images to the same size if necessary to make sprite sheets smaller and more organized
+* add other tasks that may help development
